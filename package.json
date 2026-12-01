@@ -164,7 +164,7 @@
     "eval:skills": "node scripts/eval/skills.mjs"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "1.1.0",
+    "@napi-rs/canvas": "1.2.1",
     "@tauri-apps/cli": "^2"
   },
   "dependencies": {
