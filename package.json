@@ -164,16 +164,16 @@
     "eval:skills": "node scripts/eval/skills.mjs"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "1.1.0",
+    "@napi-rs/canvas": "1.2.1",
     "@tauri-apps/cli": "^2"
   },
   "dependencies": {
-    "@huggingface/transformers": "^4.3.2",
-    "ajv": "8.20.0",
+    "@huggingface/transformers": "^4.4.0",
+    "ajv": "8.21.0",
     "kokoro-js": "^1.2.1",
     "node-pty": "^1.1.0",
     "ogg-opus-decoder": "^1.7.5",
-    "undici": "^6.29.1"
+    "undici": "^6.29.2"
   },
   "overrides": {
     "adm-zip": "0.6.1",
